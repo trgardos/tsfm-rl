@@ -27,7 +27,7 @@ reality. Your job is to understand the setup and reason about why.
 - **Any resources are allowed, including AI assistants.** The deliverable is a
   face-to-face conversation, where you will be asked to explain and defend
   everything you bring. Only bring what you understand.
-- **Please don't share or post this repository.** It is unpublished research code.
+- **Please keep your answers to yourself** until the selection process is over.
 
 ## Setup (not timed)
 
