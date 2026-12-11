@@ -28,17 +28,23 @@ reality. Your job is to understand the setup and reason about why.
   face-to-face conversation, where you will be asked to explain and defend
   everything you bring. Only bring what you understand.
 - **Please keep your answers to yourself** until the selection process is over.
+  Work in your local clone; don't push your work to a public fork or repository.
 
 ## Setup (not timed)
 
 You need Python 3.10+, Git and [uv](https://docs.astral.sh/uv/).
 
 ```bash
+git clone https://github.com/trgardos/tsfm-rl.git
+cd tsfm-rl
 uv sync --locked
 uv run python challenge/surrogate_gap.py
 ```
 
-The second command takes about a minute on a laptop CPU and should end with a
+Clone this repository, not the upstream one linked in the top-level README:
+only this one contains the `challenge/` folder.
+
+The last command takes about a minute on a laptop CPU and should end with a
 small table. If setup fails and you cannot fix it in 30 minutes, stop and do the
 tasks from the table below and the code alone. Tell us what went wrong.
 
